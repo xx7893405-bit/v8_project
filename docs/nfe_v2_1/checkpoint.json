@@ -1,0 +1,114 @@
+{
+  "id": "20261222T145815Z",
+  "state": "paused",
+  "mode": "offline",
+  "strategy": "NFE V2.1",
+  "symbol": "BTC-USDT-SWAP",
+  "baseline": "M1.0",
+  "candidate_only": "M1.1",
+  "comparisons": [
+    "M1.2",
+    "M1.3"
+  ],
+  "live": false,
+  "adopted_change": false,
+  "definition": "Account PF uses USDT. Unit PF uses PnL divided by initial planned loss per trade. Identical net multiples preserve PF.",
+  "funding_included": false,
+  "git": "67b4b20201ffbb4e4e101c965e5539e0759261f1",
+  "dirty_sha256": "b3c28fa0e3e2f185a10c552fc10fadca30ba463fa4c94e6db50a5153192817ff",
+  "source_manifests": {
+    "reports/nfe_v2_btc5_tp_gate/20261222T125306Z/DELIVERY_MANIFEST.json": "841591a09fb5393b83df485119877907b4bd616f6e2f00f4c95be40e9a85bd81",
+    "reports/nfe_v2_1/20261222T135120Z/DELIVERY_MANIFEST.json": "9e748f546b143331a0556e7e1040d527f7f729701abc90cd651b44c9dfbde356",
+    "reports/nfe_v2_1_sizing/20261222T142116Z/DELIVERY_MANIFEST.json": "9232226675dcd9917b898913363413f6b6fb3f14ecfadb7fc3cc088457ae36d5",
+    "reports/nfe_v2_1_caps/20261222T143930Z/DELIVERY_MANIFEST.json": "93350aba438a942ab76882b213cbcda222f2e1eaec86cae2677b8db8002204f9"
+  },
+  "verified_receipts": 67,
+  "metrics": [
+    {
+      "cost": 1,
+      "model": "M1.0",
+      "n": 169,
+      "unit_pf": 1.1932012586665683,
+      "account_pf": 1.3639968642448475,
+      "pnl_usdt": 1283.262943749068,
+      "ret_pct": 2.138771572915113,
+      "mdd_pct": 8.748125463390066
+    },
+    {
+      "cost": 1,
+      "model": "M1.1",
+      "n": 169,
+      "unit_pf": 1.1932012586664111,
+      "account_pf": 1.4101773388978003,
+      "pnl_usdt": 2146.058487757538,
+      "ret_pct": 3.576764146262564,
+      "mdd_pct": 13.07233291005343
+    },
+    {
+      "cost": 1,
+      "model": "M1.2",
+      "n": 169,
+      "unit_pf": 1.1932012586664111,
+      "account_pf": 1.3846976775741502,
+      "pnl_usdt": 2575.477506742058,
+      "ret_pct": 4.292462511236763,
+      "mdd_pct": 16.79831392320832
+    },
+    {
+      "cost": 1,
+      "model": "M1.3",
+      "n": 169,
+      "unit_pf": 1.1932012586664111,
+      "account_pf": 1.3595251699738615,
+      "pnl_usdt": 3188.727980729982,
+      "ret_pct": 5.31454663454997,
+      "mdd_pct": 21.67680238461489
+    },
+    {
+      "cost": 2,
+      "model": "M1.0",
+      "n": 123,
+      "unit_pf": 0.8956278592161738,
+      "account_pf": 1.0576497734133268,
+      "pnl_usdt": 192.3101547630387,
+      "ret_pct": 0.3205169246050644,
+      "mdd_pct": 8.814793086671113
+    },
+    {
+      "cost": 2,
+      "model": "M1.1",
+      "n": 123,
+      "unit_pf": 0.8956278592161124,
+      "account_pf": 1.0728226370570573,
+      "pnl_usdt": 353.5210277183129,
+      "ret_pct": 0.5892017128638548,
+      "mdd_pct": 13.15709695221767
+    },
+    {
+      "cost": 2,
+      "model": "M1.2",
+      "n": 123,
+      "unit_pf": 0.8956278592161124,
+      "account_pf": 1.0639645410268332,
+      "pnl_usdt": 387.2311835465949,
+      "ret_pct": 0.6453853059109915,
+      "mdd_pct": 16.86582790864178
+    },
+    {
+      "cost": 2,
+      "model": "M1.3",
+      "n": 123,
+      "unit_pf": 0.8956278592161122,
+      "account_pf": 1.0051473129809634,
+      "pnl_usdt": 37.95130002627712,
+      "ret_pct": 0.06325216671046187,
+      "mdd_pct": 20.21544735995945
+    }
+  ],
+  "limits": "Previously seen samples. Prior research dependencies, full market data and Python environment remain on the Mac.",
+  "original_archive": "NFE_V2.1_20261222T145815Z.zip",
+  "original_sha256": "af37295f68b51c4bd5ad29766dda6f6d87549bfa4885be5f571ce62cde1ce368",
+  "public_archive": "NFE_V2.1_research.zip",
+  "public_sha256": "6e9364071de3ec29d315433cd7ffc90e3d79c9f307201c0b7baf73817b941c24",
+  "paired_ledger": "reports/nfe_v2_1_caps/20261222T143930Z/paired.csv"
+}
